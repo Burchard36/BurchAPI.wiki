@@ -5,3 +5,4 @@
 # Documentation
 ##   Inventories
 -    [Creating an inventory](https://google.com)
+-    [Creating Clickable items](https://google.com)
