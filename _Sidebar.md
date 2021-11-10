@@ -6,4 +6,4 @@
 ##   Inventories
 -    [Creating an inventory](https://google.com)
 -    [Creating Clickable items](https://google.com)
--    [Examples](https://google.com
+-    [Examples](https://google.com)
