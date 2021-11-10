@@ -4,4 +4,4 @@
 
 # Documentation
 ##   Inventories
-###     [Creating an inventory](https://google.com)
+-    [Creating an inventory](https://google.com)
