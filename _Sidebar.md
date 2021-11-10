@@ -1,6 +1,6 @@
 # Importing
-  - [How versioning works](https://google.com)
-  - [Maven Import]
+  - [How versioning works](https://github.com/Burchard36/BurchAPI/wiki/How-Versioning-Works)
+  - [Maven Import](https://github.com/Burchard36/BurchAPI/wiki/How-Versioning-Works)
 
 # Documentation
 ##   Inventories
