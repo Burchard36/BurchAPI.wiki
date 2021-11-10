@@ -1,1 +1,1 @@
-Dalton Burchard
+*Wiki written by: Dalton Burchard*
