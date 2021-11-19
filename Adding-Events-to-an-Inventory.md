@@ -2,7 +2,7 @@
 
 *This library comes with a very extensive EventApi for inventories!*
 
-***WARNING!! If you using anything with events with this library PLEASE look into this method to register the PluginInventory to the Event Bust!!!***
+***WARNING!! If you using anything with events with this library PLEASE look into [this](https://github.com/Burchard36/BurchAPI/wiki/Registering-the-PluginInventory) method to register the PluginInventory to the Event Bust!!!***
 
 ## Adding an onClose event
 
