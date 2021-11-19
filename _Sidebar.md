@@ -7,5 +7,5 @@
 -    [Creating an inventory](https://github.com/Burchard36/BurchAPI/wiki/Creating-an-inventory)
 -    [Adding events to an inventory](https://github.com/Burchard36/BurchAPI/wiki/Creating-an-inventory#plugininventory-events)
 -    [Creating Clickable items]()
--    ***IMPORTANT!*** [Registering the PluginInventory]()
+-    ***IMPORTANT!*** [Registering the PluginInventory](https://github.com/Burchard36/BurchAPI/wiki/Registering-the-PluginInventory)
 -    [Examples]()
