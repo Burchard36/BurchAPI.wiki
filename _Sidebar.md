@@ -4,6 +4,6 @@
 
 # Documentation
 ##   Inventories
--    [Creating an inventory](https://google.com)
+-    [Creating an inventory](https://github.com/Burchard36/BurchAPI/wiki/Creating-an-inventory)
 -    [Creating Clickable items](https://google.com)
 -    [Examples](https://google.com)
