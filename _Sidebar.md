@@ -13,6 +13,6 @@
 ## Commands
 
 -    [Creating a ApiCommand](https://github.com/Burchard36/BurchAPI/wiki/Creating-a-ApiCommand)
--    [Handling Player Senders]()
+-    [Handling Player Senders](https://github.com/Burchard36/BurchAPI/wiki/Handling-player-senders)
 -    [Handling Console Senders]()
 -    [Registering the ApiCommand]()
