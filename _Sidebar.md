@@ -4,8 +4,15 @@
 
 # Documentation
 ##   Inventories
--    [Creating an inventory](https://github.com/Burchard36/BurchAPI/wiki/Creating-an-inventory)
--    [Adding events to an inventory](https://github.com/Burchard36/BurchAPI/wiki/Adding-Events-to-an-Inventory)
+-    [Creating an PluginInventory](https://github.com/Burchard36/BurchAPI/wiki/Creating-an-inventory)
+-    [Adding events to an PluginInventory](https://github.com/Burchard36/BurchAPI/wiki/Adding-Events-to-an-Inventory)
 -    [Creating Clickable items]()
 -    ***IMPORTANT!*** [Registering the PluginInventory](https://github.com/Burchard36/BurchAPI/wiki/Registering-the-PluginInventory)
 -    [Examples]()
+
+## Commands
+
+-    [Creating a ApiCommand]()
+-    [Handling Player Senders]()
+-    [Handling Console Senders]()
+-    [Registering the ApiCommand]()
