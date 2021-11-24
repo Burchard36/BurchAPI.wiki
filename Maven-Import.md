@@ -26,7 +26,7 @@ And then you need to add the dependency to your project
     <dependency>
         <groupId>com.github.Burchard36</groupId>
         <artifactId>BurchAPI</artifactId>
-        <version>01-AC-02</version>
+        <version>01-AC-03</version>
         <scope>compile</scope>
     </dependency>
 </dependencies>
