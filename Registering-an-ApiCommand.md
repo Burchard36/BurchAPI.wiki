@@ -5,7 +5,7 @@ Registering a ApiCommand is rather simple, here is how its done:
 ```java
 ApiCommand command = new ApiCommand("help", "/help <page", "Shows a help menu to the user", new ArrayList<>());
 
-ApiLib.registerCommand(command);
+BurchAPI.registerCommand(command);
 
 ```
 
