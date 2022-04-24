@@ -9,7 +9,7 @@ public class HelpCommand extends ApiCommand {
         this.onPlayerSender((playerSent) -> {
             Player player = playerSent.player();
             List<String> args = playerSent.args();
-        })
+        }); // You can change onConsoleSender and onTabComplete here, check usages on the sidebar
     }
 }
 
