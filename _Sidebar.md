@@ -1,5 +1,6 @@
 # Importing
   - [Maven Import](https://github.com/Burchard36/BurchAPI/wiki/Maven-Import)
+  - [Gradle Import](https://github.com/Burchard36/BurchAPI/wiki/Gradle-Import)
 
 # Documentation
 ##   Inventories
