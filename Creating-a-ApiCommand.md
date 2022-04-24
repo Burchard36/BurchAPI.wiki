@@ -12,7 +12,7 @@ Creating an ApiCommnd requires you to have the 4 arguments:
 The best way to register command is by extending the ApiCommand class:
 
 ```java
-public class TestCommand extends ApiCommand {
+public class HelpCommand extends ApiCommand {
 
 }
 ```
@@ -22,15 +22,23 @@ The next step is to add either one of these annotations:
 ```java
 @RegisterCommand(
     name = "helpcommand"
-);
+)
 
 // OR
 
-@CommandName( name = "helpcommand");
+@CommandName( name = "helpcommand")
 ```
 
 This Annotation sets the mandatory Command-Name for the command to be registered
 
 To view more about the Annotations for commands this plugin provides view [url=https://google.com]this section here[/url] to view more about them!
 
+The Annotation you choose goes on the top of the class file itself like so:
+
+```java
+@RegisterCommand( name = "helpcommand" )
+public class TestCommand extends ApiCommand {
+
+}
+```
 
