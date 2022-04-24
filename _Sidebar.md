@@ -14,5 +14,5 @@
 
 -    [Creating a ApiCommand](https://github.com/Burchard36/BurchAPI/wiki/Creating-a-ApiCommand)
 -    [Handling Player Senders](https://github.com/Burchard36/BurchAPI/wiki/Handling-player-senders)
--    [Handling Console Senders]()
+-    [Handling Console Senders](https://github.com/Burchard36/BurchAPI/wiki/Handling-console-senders)
 -    [Annotations and you](https://github.com/Burchard36/BurchAPI/wiki/Annotations-and-you)
