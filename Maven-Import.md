@@ -22,8 +22,8 @@ Do note you will need a shade plugin for this to be shaded into your plugins jar
                     </execution>
                 </executions>
             </plugin>
+            . . .
         </plugins>
-        . . .
     </build>
 ```
 
