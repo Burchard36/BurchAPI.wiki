@@ -1,5 +1,4 @@
 # Importing
-  - [How versioning works](https://github.com/Burchard36/BurchAPI/wiki/How-Versioning-Works)
   - [Maven Import](https://github.com/Burchard36/BurchAPI/wiki/Maven-Import)
 
 # Documentation
