@@ -3,7 +3,7 @@
   - [Gradle Import](https://github.com/Burchard36/BurchAPI/wiki/Gradle-Import)
 
 # Setting up the API
--    [Your main class and you]()
+-    [Your main class and you](https://github.com/Burchard36/BurchAPI/wiki/You-main-class-and-you)
 
 
 #   Inventory API
