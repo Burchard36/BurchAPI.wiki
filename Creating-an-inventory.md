@@ -30,7 +30,7 @@ Another thing to mention, ALL methods of PluginInventory are chainable.
 An inventory can have specific event handling for when the inventory opens, closes and is clicked
 
 **_Notice_** You are NOT meant to use the onClick() event as a way of handling items clicked, for that view [Clickable Items]() this guide shows
-you how to handle specific item click events, with a very unique API :)
+you how to handle specific item click events as well as adding items to the inventory, with a very unique API :)
 
 ```java
 PluginInventory inventory = new PluginInventory(9, "&a&lInventory")
