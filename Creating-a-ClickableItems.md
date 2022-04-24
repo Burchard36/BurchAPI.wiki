@@ -24,14 +24,14 @@ There is a few different methods:
 
     1. Setting a specific slots ClickableItem
        
-        ```java
+```java
     
-            ClickableItem item = new ClickableItem(Material.STONE, 1)
-                .onClick((onClick) -> {
-                    final InventoryClickEvent event = onClick.clickEvent();
-                     // Do things with event for this specific item
-                });
+    ClickableItem item = new ClickableItem(Material.STONE, 1)
+       .onClick((onClick) -> {
+           final InventoryClickEvent event = onClick.clickEvent();
+           // Do things with event for this specific item
+        });
             
-            PluginInventory inventory = new PluginInventory(9, "&a&lInventory")
-                .setClickableItemAtSlot(0, item);
-        ```
+    PluginInventory inventory = new PluginInventory(9, "&a&lInventory")
+       .setClickableItemAtSlot(0, item);
+```
