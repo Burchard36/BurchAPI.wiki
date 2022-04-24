@@ -2,15 +2,15 @@
   - [Maven Import](https://github.com/Burchard36/BurchAPI/wiki/Maven-Import)
   - [Gradle Import](https://github.com/Burchard36/BurchAPI/wiki/Gradle-Import)
 
-# Documentation
-##   Inventories (Work in Progress)
+
+#   Inventory API (Work in Progress)
 -    [Creating an PluginInventory](https://github.com/Burchard36/BurchAPI/wiki/Creating-an-inventory)
 -    [Adding events to an PluginInventory](https://github.com/Burchard36/BurchAPI/wiki/Adding-Events-to-an-Inventory)
 -    [Creating Clickable items]()
 -    ***IMPORTANT!*** [Registering the PluginInventory](https://github.com/Burchard36/BurchAPI/wiki/Registering-the-PluginInventory)
 -    [Examples]()
 
-## Commands
+## Command API
 
 -    [Creating a ApiCommand](https://github.com/Burchard36/BurchAPI/wiki/Creating-a-ApiCommand)
 -    [Handling Player Senders](https://github.com/Burchard36/BurchAPI/wiki/Handling-player-senders)
