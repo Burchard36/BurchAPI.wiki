@@ -23,13 +23,3 @@ PluginInventory inventory = new PluginInventory(9, "&a&lInventory")
     .setDisplayName("&b&lNew Name");
 ```
 ***
-## Adding an InventoryHolder
-
-To add a InventoryHolder, you first need to have a InventoryHolder created, you can view more [here](https://www.spigotmc.org/threads/custom-inventoryholders.253149/) and [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/InventoryHolder.html)
-
-Once you have your holder, simple add it to the PluginInventory instance:
-
-```java
-PluginInventory inventory = new PluginInventory(9, "&a&lInventory")
-    .setInventoryHolder(yourHolder);
-```
