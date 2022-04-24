@@ -40,7 +40,7 @@ Then, you need the JitPack repository added to your project:
 </repositories>
 ```
 
-And finally you can add the Maven dependency inside your dependencies
+And finally you can add the Maven dependency inside your dependencies, make sure the scope is compile or the API wont shade!
 
 ```xml
 <dependencies>
