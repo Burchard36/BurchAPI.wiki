@@ -1,1 +1,38 @@
-t
+## Gradle importing
+
+Firstly you need a shadow plugin to shade the API into your plugin:
+
+```gradle
+plugins {
+    id 'java'
+    id "com.github.johnrengelman.shadow" version "7.1.2"
+}
+```
+
+Next, you need to import the JitPack repository, this snippet can be put anywhere in your build.gradle
+```gradle
+allprojects {
+    repositories {
+        maven { url 'https://jitpack.io' }
+    }
+}
+```
+
+After this, you need to setup shadowJar task:
+
+```gradle
+shadowJar {
+    archiveBaseName.set('JarNameYouWant')
+}
+```
+
+From here, you then need to add the Dependency into your dependencies:
+
+```gradle
+dependencies {
+    . . .
+    implementation 'com.github.Burchard36:BurchAPI:2.1.3'
+}
+```
+
+Then after you do this, simply run the `shadowJar` task and use the jar with BurchAPI shaded in! (It will be the name of the name your set in the shadowJar task)
