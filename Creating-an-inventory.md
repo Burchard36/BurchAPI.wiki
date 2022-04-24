@@ -1,6 +1,4 @@
-# How do you create an inventory?
-
-Creating one is rather simple, you take a `PluginInventory` class and initialize it like so:
+Creating a Inventory is rather simple, you take a `PluginInventory` class and initialize it like so:
 
 ```java
 PluginInventory inventory = new PluginInventory(9, "&a&lInventory");
@@ -29,7 +27,7 @@ Another thing to mention, ALL methods of PluginInventory are chainable.
 
 An inventory can have specific event handling for when the inventory opens, closes and is clicked
 
-**_Notice_** You are NOT meant to use the onClick() event as a way of handling items clicked, for that view [Clickable Items]() this guide shows
+**_Notice_** You are NOT meant to use the onClick() event as a way of handling items clicked, for that view [Clickable Items](https://github.com/Burchard36/BurchAPI/wiki/Creating-a-ClickableItems) this guide shows
 you how to handle specific item click events as well as adding items to the inventory, with a very unique API :)
 
 ```java
