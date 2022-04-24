@@ -1,4 +1,4 @@
-# Creating the ApiCommand instance
+# Creating your command class
 
 This CommandAPI provides 3 major functions:
 
