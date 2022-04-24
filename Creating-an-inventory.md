@@ -50,3 +50,18 @@ PluginInventory inventory = new PluginInventory(9, "&a&lInventory")
         // this event will take priority over the cancellation
     });
 ```
+
+# Showing the inventory to the player
+
+After you add all your ClickableItems, Inventory events, and Inventory property changes you want, you can now show that inventory to a Player
+on the server
+
+I recommend keeping some type of singleton reference to the PluginInventory class, that way you are constantly reconstructing a PluginInventory
+
+Here is how you open the inventory to a player:
+
+
+```java
+
+
+```
