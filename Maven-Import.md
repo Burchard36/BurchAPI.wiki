@@ -48,7 +48,7 @@ And finally you can add the Maven dependency inside your dependencies, make sure
     <dependency>
         <groupId>com.github.Burchard36</groupId>
         <artifactId>BurchAPI</artifactId>
-        <version>2.1.3</version>
+        <version>2.1.4</version>
         <scope>compile</scope>
     </dependency>
 </dependencies>
