@@ -31,7 +31,7 @@ The next step is to add either one of these annotations:
 
 This Annotation sets the mandatory Command-Name for the command to be registered
 
-To view more about the Annotations for commands this plugin provides view [ThisPage](https://github.com/Burchard36/BurchAPI/wiki/Annotations-and-you) to view more about them!
+To view more about the Annotations for commands this plugin provides view [This Page](https://github.com/Burchard36/BurchAPI/wiki/Annotations-and-you) to view more about them!
 
 The Annotation you choose goes on the top of the class file itself like so:
 
