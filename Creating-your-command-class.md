@@ -1,15 +1,13 @@
 # Creating the ApiCommand instance
 
-Instead of using Spigot/Paper's built-in Command Handling system, you may use the command handling system provided by BurchAPI! It offers a smooth functional interface API (Just like the PluginInventory!) 
+This CommandAPI provides 3 major functions:
 
-Creating an ApiCommnd requires you to have the 4 arguments:
+ - Auto registration of command just by adding an Annotation
+ - FunctionalInterface methods for Player and Console command sender
+ - FunctionalInterface methods for handling tab completion
 
-* String - command name (Eg /commandNameHere)
-* String - usage message (Eg Invalid syntax! Usage: /command <something>)
-* String - Description of the command
-* ArrayList of Strings - This is for the aliases, this can be an empty ArrayList
 
-The best way to register command is by extending the ApiCommand class:
+To get started, create your command class and extend ApiCommand
 
 ```java
 public class HelpCommand extends ApiCommand {
@@ -29,7 +27,8 @@ The next step is to add either one of these annotations:
 @CommandName( name = "helpcommand")
 ```
 
-This Annotation sets the mandatory Command-Name for the command to be registered
+This Annotation sets the mandatory Command-Name for the command to be registered, these annotations make it so you're ApiCommand gets registered without
+you ever need to call it!
 
 To view more about the Annotations for commands this plugin provides view [This Page](https://github.com/Burchard36/BurchAPI/wiki/Annotations-and-you) to view more about them!
 
@@ -42,3 +41,22 @@ public class TestCommand extends ApiCommand {
 }
 ```
 
+# Dependency Injection
+
+If you don't know what this is, read this article [Here](https://www.spigotmc.org/wiki/using-dependency-injection/)
+
+As you notice, this Command API library auto registers your commands, and you may want to access other managers/sub-systems from your main JavaPlugin class. Well, do not worry! The API will automatically inject your plugin's class `extending JavaPlugin` just by passing it through the constructor:
+
+```
+@CommandName(name = "help")
+@CommandDescription(description = "A command that does something")
+@CommandUsage(usageMessage = "/<command>")
+@CommandAliases(aliases = { "alias1", "alias2"})
+public class HelpCommand extends ApiCommand {
+    public HelpCommand(YourPluginsMainCLass pluginInstance) {
+
+    }
+}
+```
+
+Just by adding that to your constructor, when the auto registration runs your class `extending JavaPlugin` will automatically get provided!
