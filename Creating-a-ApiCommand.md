@@ -1,16 +1,36 @@
 # Creating the ApiCommand instance
 
-Instead of using Spigot/Paper's built in Command Handling system, you may use the command handling system provided by BurchAPI! It offers a smooth functional interface API (Just like the PluginInventory!) 
+Instead of using Spigot/Paper's built-in Command Handling system, you may use the command handling system provided by BurchAPI! It offers a smooth functional interface API (Just like the PluginInventory!) 
 
-Creating a ApiCommnd requires you to have the 4 arguments:
+Creating an ApiCommnd requires you to have the 4 arguments:
 
 * String - command name (Eg /commandNameHere)
 * String - usage message (Eg Invalid syntax! Usage: /command <something>)
 * String - Description of the command
-* ArrayList of String's - This for the alises, this can be an empty ArrayList
+* ArrayList of Strings - This is for the aliases, this can be an empty ArrayList
 
-Together, that will look like this:
+The best way to register command is by extending the ApiCommand class:
 
 ```java
-ApiCommand command = new ApiCommand("help", "/help <page", "Shows a help menu to the user", new ArrayList<>());
+public class TestCommand extends ApiCommand {
+
+}
 ```
+
+The next step is to add either one of these annotations:
+
+```java
+@RegisterCommand(
+    name = "helpcommand"
+);
+
+// OR
+
+@CommandName( name = "helpcommand");
+```
+
+This Annotation sets the mandatory Command-Name for the command to be registered
+
+To view more about the Annotations for commands this plugin provides view [url=https://google.com]this section here[/url] to view more about them!
+
+
