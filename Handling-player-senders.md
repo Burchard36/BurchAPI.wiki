@@ -1,5 +1,3 @@
-# Handling Player sender's
-
 Handling Player senders is done via functional interface method like so:
 
 ```java
