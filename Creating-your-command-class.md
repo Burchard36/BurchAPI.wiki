@@ -47,7 +47,7 @@ If you don't know what this is, read this article [Here](https://www.spigotmc.or
 
 As you notice, this Command API library auto registers your commands, and you may want to access other managers/sub-systems from your main JavaPlugin class. Well, do not worry! The API will automatically inject your plugin's class `extending JavaPlugin` just by passing it through the constructor:
 
-```
+```java
 @CommandName(name = "help")
 @CommandDescription(description = "A command that does something")
 @CommandUsage(usageMessage = "/<command>")
