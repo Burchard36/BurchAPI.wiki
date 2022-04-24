@@ -4,7 +4,7 @@ Firstly you need a shadow plugin to shade the API into your plugin:
 
 ```gradle
 plugins {
-    id 'java'
+    id 'java' // You should already have this
     id "com.github.johnrengelman.shadow" version "7.1.2"
 }
 ```
