@@ -8,7 +8,7 @@
 
 #   Inventory API
 -    [Creating an PluginInventory](https://github.com/Burchard36/BurchAPI/wiki/Creating-an-inventory)
--    [Creating Clickable items]()
+-    [Creating Clickable items](https://github.com/Burchard36/BurchAPI/wiki/Creating-a-ClickableItems)
 -    (Not added yet) [Examples]() 
 
 # Command API
