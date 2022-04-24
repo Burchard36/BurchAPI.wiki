@@ -3,7 +3,7 @@
   - [Gradle Import](https://github.com/Burchard36/BurchAPI/wiki/Gradle-Import)
 
 # Documentation
-##   Inventories
+##   Inventories (Workd in Progress)
 -    [Creating an PluginInventory](https://github.com/Burchard36/BurchAPI/wiki/Creating-an-inventory)
 -    [Adding events to an PluginInventory](https://github.com/Burchard36/BurchAPI/wiki/Adding-Events-to-an-Inventory)
 -    [Creating Clickable items]()
