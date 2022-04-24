@@ -7,7 +7,7 @@ the API will search for classes `extending ApiCommand` that have one of these 2 
 
 Very simple:
 
-If you are using the `@RegisterCommand` Annotation, you can simple add these fields to it:
+If you are using the `@RegisterCommand` Annotation, you can simply add these fields to it:
 
 ```java
 @RegisterCommand(
@@ -17,7 +17,7 @@ If you are using the `@RegisterCommand` Annotation, you can simple add these fie
         aliases = {"alias1", "alias2"}
 )
 ```
-These are pretty self-explanatory, hopefully. Do note, everything but the `name` field is optional, if not set they will simply be empty.
+These are pretty self-explanatory, hopefully. Do note, that everything but the `name` field is optional, if not set they will simply be empty.
 
 If you want to use the `@CommandName` Annotation, you need to add the other Annotations:
 
