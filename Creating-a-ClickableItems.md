@@ -22,16 +22,33 @@ Make sure you read [Creating a PluginInventory]() first before reading the rest 
 
 There is a few different methods:
 
-    1. Setting a specific slots ClickableItem
+-  Setting a specific slots ClickableItem
        
 ```java
-    
-    ClickableItem item = new ClickableItem(Material.STONE, 1)
-       .onClick((onClick) -> {
-           final InventoryClickEvent event = onClick.clickEvent();
-           // Do things with event for this specific item
-        });
+ClickableItem item = new ClickableItem(Material.STONE, 1)
+    .onClick((onClick) -> {
+        final InventoryClickEvent event = onClick.clickEvent();
+        // Do things with event for this specific item
+    });
             
-    PluginInventory inventory = new PluginInventory(9, "&a&lInventory")
-       .setClickableItemAtSlot(0, item);
+PluginInventory inventory = new PluginInventory(9, "&a&lInventory")
+    .setClickableItemAtSlot(0, item);
 ```
+
+- Filling all slots with a specific ClickableItem
+
+```java
+ClickableItem item = new ClickableItem(Material.STONE, 1)
+    .onClick((onClick) -> {
+        final InventoryClickEvent event = onClick.clickEvent();
+        // Do things with event for this specific item
+    });
+
+PluginInventory inventory = new PluginInventory(9, "&a&lInventory")
+    .fillWith(0, false);
+```
+
+You are probably about the boolean in this method, its called the overwrite:
+
+    When this boolean is true, it will forcefully overwrite all other ClickableItem's previously added to the PluginInventory
+When its false, the only slots that get filled are slots that do not currently contain a ClickableItem
