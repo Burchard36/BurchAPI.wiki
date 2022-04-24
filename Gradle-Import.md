@@ -18,7 +18,7 @@ allprojects {
 }
 ```
 
-After this, you need to setup shadowJar task:
+After this, you need to setup shadowJar task, this snippet can be put anywhere into your build.gradle:
 
 ```gradle
 shadowJar {
