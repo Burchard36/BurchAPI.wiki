@@ -18,7 +18,7 @@ ClickableItem item = new ClickableItem(Material.STONE, 1)
 
 # Adding ClickableItem to an inventory
 
-Make sure you read [Creating a PluginInventory]() first before reading the rest of this guide
+Make sure you read [Creating a PluginInventory](https://github.com/Burchard36/BurchAPI/wiki/Creating-an-inventory) first before reading the rest of this guide
 
 There is a few different methods:
 
