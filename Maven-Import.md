@@ -27,7 +27,7 @@ Do note you will need a shade plugin for this to be shaded into your plugins jar
     </build>
 ```
 
-Firstly you need the JitPack repository added to your project:
+Then, you need the JitPack repository added to your project:
 
 ```xml
 <repositories>
@@ -40,13 +40,11 @@ Firstly you need the JitPack repository added to your project:
 </repositories>
 ```
 
-And then you need to add the dependency to your project 
-
-**NOTE:** *The version listed in this example, is the* **CORRECT** *version to use!*
+And finally you can add the Maven dependency inside your dependencies
 
 ```xml
 <dependencies>
-   <!-- My own plugin API -->
+    . . .
     <dependency>
         <groupId>com.github.Burchard36</groupId>
         <artifactId>BurchAPI</artifactId>
