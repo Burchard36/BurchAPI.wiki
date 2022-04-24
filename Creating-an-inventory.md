@@ -62,6 +62,13 @@ Here is how you open the inventory to a player:
 
 
 ```java
+PluginInventory inventory = new PluginInventory(9, "&a&lInventory")
+    .open(typeOfPlayer);
 
+// You could of course also just do this
+
+inventory.open(typeOfPlayer);
 
 ```
+
+Obviously, the open() argument takes an instance of a Player, there is no need to register events for this plugin as they are automatically handled
