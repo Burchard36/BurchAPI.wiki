@@ -10,7 +10,7 @@ public class PrisonCore extends BurchAPI {
         this.getApiSettings()
                 .useCommandModule(true)
                 .useInventoryModule(true)
-                .blockCommandFromLoading(TestCommand.class);
+                .blockCommandFromLoading(HelpCommand.class);
     }
 
     @Override
@@ -35,4 +35,4 @@ public class PrisonCore extends BurchAPI {
 }
 ```
 
-You may notice that in the method `blockCommandFromLoading(TestCommand.class)` the argument taken here is one of your own command class that extends ApiCommand
+You may notice that in the method `blockCommandFromLoading(TestCommand.class)` the argument taken here is one of your own command classes that extends ApiCommand see [here](https://github.com/Burchard36/BurchAPI/wiki/Creating-your-command-class) if you don't know what this means
