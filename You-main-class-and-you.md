@@ -9,6 +9,7 @@ public class YourMainClass extends BurchAPI {
     @Override
     public void onPluginEnable() {
         // Handle your plugin enable methods here
+        // This is also where your able to use BurchAPI instances from the BurchAPI class
     }
 
     @Override
