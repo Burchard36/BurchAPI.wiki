@@ -3,7 +3,7 @@ Say you don't want a certain module at all to be initialized, not to fear you ca
 In your main class, you're going to be overriding a new method called `onPreApiEnable()`, from here you get access to the `getApiSettings()` method like so:
 
 ```java
-public class PrisonCore extends BurchAPI {
+public class MyPlugin extends BurchAPI {
 
     @Override
     public void onPreApiEnable() {
@@ -21,16 +21,6 @@ public class PrisonCore extends BurchAPI {
     @Override
     public void onPluginDisable() {
         // Plugin startup logic
-    }
-
-    @Override
-    public boolean isDebug() {
-        return true;
-    }
-
-    @Override
-    public String loggerPrefix() {
-        return "PrisonCore";
     }
 }
 ```
