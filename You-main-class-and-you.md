@@ -1,4 +1,4 @@
-Your main class when using our API is slightly transformed, but do not worry! This will not have any performance impacts on your server
+Your main class when using our API is slightly transformed, but do not worry! This will not have any performance impacts on your server and you will not need to reconfigure anything else for your plugin, everything else stays the same even your plugin.yml
 
 Your main class should extend `BurchAPI` instead of your conventional `JavaPlugin` (BurchAPI is a type of JavaPlugin)
 
