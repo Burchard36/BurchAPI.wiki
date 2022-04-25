@@ -2,10 +2,20 @@
 
 Firstly you need a shadow plugin to shade the API into your plugin:
 
+Note: If you already have a shade plugin setup, then jump to the last 2 code blocks they are all that matter to you.
+
 ```gradle
 plugins {
     id 'java' // You should already have this
     id "com.github.johnrengelman.shadow" version "7.1.2"
+}
+```
+
+After this, you need to setup shadowJar task, this snippet can be put anywhere into your build.gradle:
+
+```gradle
+shadowJar {
+    archiveBaseName.set('JarNameYouWant')
 }
 ```
 
@@ -15,14 +25,6 @@ allprojects {
     repositories {
         maven { url 'https://jitpack.io' }
     }
-}
-```
-
-After this, you need to setup shadowJar task, this snippet can be put anywhere into your build.gradle:
-
-```gradle
-shadowJar {
-    archiveBaseName.set('JarNameYouWant')
 }
 ```
 
