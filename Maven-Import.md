@@ -46,7 +46,6 @@ And finally you can add the Maven dependency inside your dependencies, make sure
 
 ```xml
 <dependencies>
-    . . .
     <dependency>
         <groupId>com.github.Burchard36</groupId>
         <artifactId>BurchAPI</artifactId>
