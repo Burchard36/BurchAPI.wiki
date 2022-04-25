@@ -4,6 +4,7 @@
 
 # Setting up the API
 -    [Your main class and you](https://github.com/Burchard36/BurchAPI/wiki/You-main-class-and-you)
+-    [Editing API Settings](https://github.com/Burchard36/BurchAPI/wiki/Editing-API-Settings) (Optional)
 
 
 #   Inventory API
