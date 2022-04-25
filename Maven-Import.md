@@ -2,6 +2,8 @@
 
 Do note you will need a shade plugin for this to be shaded into your plugins jar
 
+Note: If you already have a shade plugin setup, then skip to the last 2 code blocks.
+
 ```xml
     <build>
         <plugins>
