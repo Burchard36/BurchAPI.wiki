@@ -22,6 +22,8 @@ public class MyPlugin extends BurchAPI {
     public void onPluginDisable() {
         // Plugin startup logic
     }
+
+    // Other optional overrides can still go here
 }
 ```
 
