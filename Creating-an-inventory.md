@@ -1,4 +1,6 @@
-Creating a Inventory is rather simple, you take a `PluginInventory` class and initialize it like so:
+Creating an Inventory is rather simple, you take a `PluginInventory` class and initialize it like so:
+
+[Javadocs](https://burchard36.github.io/BurchAPI/com/burchard36/api/inventory/PluginInventory.html) for this class
 
 ```java
 PluginInventory inventory = new PluginInventory(9, "&a&lInventory");
