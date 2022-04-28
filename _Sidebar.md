@@ -18,3 +18,9 @@
 -    [Handling Player Senders](https://github.com/Burchard36/BurchAPI/wiki/Handling-player-senders)
 -    [Handling Console Senders](https://github.com/Burchard36/BurchAPI/wiki/Handling-console-senders)
 -    [Annotations and you](https://github.com/Burchard36/BurchAPI/wiki/Annotations-and-you)
+
+# DataStore API (Coming up in an update
+
+## Using internally built-in DataStore types.
+
+## Creating your own DataStore type!
