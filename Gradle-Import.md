@@ -33,7 +33,7 @@ From here, you then need to add the Dependency into your dependencies:
 ```gradle
 dependencies {
     . . .
-    implementation 'com.github.Burchard36:BurchAPI:2.1.4'
+    implementation 'com.github.Burchard36:BurchAPI:2.1.7'
 }
 ```
 
