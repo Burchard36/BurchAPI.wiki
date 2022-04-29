@@ -23,4 +23,9 @@
 
 ## Using internally built-in DataStore types.
 
+[JsonPlayerDataStore]()
+-    [How to get the DataStore object]()
+-    [Setting up your Player data file]()
+-    [Retrieving data from the DataStore]()
+
 ## Creating your own DataStore type!
